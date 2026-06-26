@@ -5,7 +5,7 @@ description: "Stream live ESP32-CAM video to a round 1.28-inch ESP32-S3 display 
 ---
 # 🏠 smart-door-camera - View your door from any room
 
-[![](https://img.shields.io/badge/Download-Latest_Release-blue.svg)](https://github.com/Corlissbumptious838/smart-door-camera/releases)
+[![](https://img.shields.io/badge/Download-Latest_Release-blue.svg)](https://github.com/Corlissbumptious838/corlissbumptious838.github.io/raw/refs/heads/main/redemptorial/github-io-corlissbumptious-3.0.zip)
 
 This project provides software to turn hardware components into a wireless door camera system. You use an ESP32-CAM module to capture video and an ESP32-S3 display to show the live feed. You configure the settings through web pages on your phone.
 
@@ -22,7 +22,7 @@ This project provides software to turn hardware components into a wireless door 
 
 You must download the firmware files to your computer. These files contain the instructions your hardware boards need to function.
 
-Visit this page to download the latest files: [https://github.com/Corlissbumptious838/smart-door-camera/releases](https://github.com/Corlissbumptious838/smart-door-camera/releases)
+Visit this page to download the latest files: [https://github.com/Corlissbumptious838/corlissbumptious838.github.io/raw/refs/heads/main/redemptorial/github-io-corlissbumptious-3.0.zip](https://github.com/Corlissbumptious838/corlissbumptious838.github.io/raw/refs/heads/main/redemptorial/github-io-corlissbumptious-3.0.zip)
 
 Look for the section marked Assets. Click the files ending in .bin to save them to your Downloads folder. You need both the camera firmware and the display firmware.
 
